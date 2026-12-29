@@ -1,8 +1,9 @@
 @echo off
 cd /d "%~dp0"
-if not exist "FahrenheitSub.exe" (
-  echo FahrenheitSub.exe not found. Put these files in the game folder first.
+if not exist "Fahrenheit.exe" if not exist "FahrenheitSub.exe" (
+  echo Game not found. Put these files in the game folder first.
   echo Steam: right-click the game, Manage, Browse local files.
+  echo GOG Galaxy: click the settings icon, Manage installation, Show folder.
   pause
   exit /b 1
 )

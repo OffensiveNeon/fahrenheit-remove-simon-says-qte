@@ -2,7 +2,9 @@
 
 ![Before and after](images/header.jpg)
 
-**Version 0.1.2 (beta)** · by NeonGamingMods
+**Version 0.2 (beta)** · by NeonGamingMods
+
+Works with the **Remastered version on Steam** and the **original 2005 game on GOG** (new in 0.2).
 
 ## Description
 
@@ -24,7 +26,7 @@ Get the zip from the [latest release](../../releases/latest).
 
 ## Installation
 
-1. Extract the zip files to the game folder.
+1. Close the game and extract the zip files to the game folder.
 2. Double-click `Install.bat`.
 3. That is all. Play.
 
@@ -34,14 +36,14 @@ Double-click `Uninstall.bat` to uninstall the mod.
 
 ### If something goes wrong
 
-The mod only changes `FahrenheitSub.exe` and some caption text in `BigFile_PC.d02`. It
-doesn't touch your saves. If the game won't start or acts strange, run `Uninstall.bat`.
+The mod only changes the game exe (`FahrenheitSub.exe` in the Remaster, `Fahrenheit.exe` in the
+2005 game) and some caption text in `BigFile_PC.d02`. It doesn't touch your saves. If the game won't start or acts strange, run `Uninstall.bat`.
 If that doesn't help, Steam can always restore the original files: right-click the game →
-**Properties → Installed Files → Verify integrity of game files**.
+**Properties → Installed Files → Verify integrity of game files**. On GOG, reinstall the game.
 
 ## Known limits (beta)
 
-- Tested in Reconstruction, Lost Love, The Storm and The Fugitive. Let me know if another chapter has problems.
+- Tested in Reconstruction, Lost Love, The Storm and The Fugitive, on both versions. Let me know if another chapter has problems.
 - Meter mini-games (alternating two keys) still have to be played.
 - Mood bars and lives counter still show.
 - In non-English languages, the "GET READY!" / "GREAT!" / "FAILED!" text may still appear
@@ -49,13 +51,16 @@ If that doesn't help, Steam can always restore the original files: right-click t
 
 ## Requirements
 
-Steam version of the game. Nothing else to install.
+The Remastered version on Steam, or the original 2005 game from GOG. Nothing else to install.
+
+The GOG version of the Remaster is untested. If your files don't match a version the mod
+knows, the installer leaves them untouched.
 
 ## Antivirus warnings
 
 Some antivirus tools and browsers flag batch files that start PowerShell. That's a false
 positive. `patch.ps1` is a plain-text script you can read before running: it changes a few
-bytes in `FahrenheitSub.exe` (every change is listed at the top of the script) and refuses
+bytes in the game exe (every change is listed at the top of the script) and refuses
 to write anything if your files don't match the expected version.
 
 If Windows shows a blue "Windows protected your PC" box when you run `Install.bat`, click
